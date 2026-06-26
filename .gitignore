@@ -1,0 +1,8 @@
+# Local notes and generated files
+*.log
+*.tmp
+
+# Do not commit installer binaries directly; upload them to GitHub Releases.
+*.exe
+*.msi
+*.zip
